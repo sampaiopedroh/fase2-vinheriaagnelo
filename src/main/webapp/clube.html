@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clube Agnello - Assinatura de Vinhos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/globais.css">
+    <link rel="stylesheet" href="css/header-footer.css">
+    <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+    <header class="cabecalho-principal">
+        <div class="container-cabecalho">
+            <a href="index.jsp" class="logo">
+                <h1>Vinheria Agnello</h1>
+            </a>
+            
+            <button class="btn-menu-mobile" id="btn-mobile" aria-label="Abrir Menu">
+                ☰
+            </button>
+
+            <nav class="menu-navegacao" id="menu">
+                <ul>
+                    <li><a href="index.jsp">Início</a></li>
+                    <li><a href="vitrine">Catálogo</a></li>
+                    <li><a href="quiz.html">Sommelier Virtual</a></li>
+                    <li><a href="clube.html" class="ativo">Clube Agnello</a></li>
+                </ul>
+            </nav>
+            <div class="icones-usuario" id="icones-user">
+                <a href="#" class="icone-login">Entrar</a>
+                <a href="carrinho.html" class="icone-carrinho">Carrinho (0)</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pagina-clube">
+        <section class="banner-clube" style="text-align: center; padding: 4rem 1rem;">
+            <h2>Clube Agnello</h2>
+            <p>Receba mensalmente uma curadoria exclusiva feita pelo Sr. Giulio e pela Bianca.</p>
+        </section>
+
+        <section class="grid-planos" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; max-width: 900px; margin: 0 auto;">
+            <div class="card-plano" style="border: 1px solid var(--cor-borda); padding: 2rem; border-radius: 8px; text-align: center; background: var(--cor-branco); box-shadow: var(--sombra-suave);">
+                <h3 style="font-size: 1.5rem; color: var(--cor-primaria-escura);">Plano Essencial</h3>
+                <p style="margin: 1.5rem 0; color: var(--cor-texto-claro);">2 vinhos selecionados para o seu dia a dia, perfeitos para harmonizar com massas e petiscos.</p>
+                <p style="font-size: 1.8rem; font-weight: 700; color: var(--cor-primaria); margin-bottom: 2rem;">R$ 99,00<span style="font-size: 1rem; color: var(--cor-texto-claro); font-weight: 400;">/mês</span></p>
+                <a href="#" class="botao-primario" style="display: block; width: 100%;">Assinar Plano Essencial</a>
+            </div>
+            
+            <div class="card-plano" style="border: 2px solid var(--cor-primaria); padding: 2rem; border-radius: 8px; text-align: center; background: var(--cor-branco); box-shadow: var(--sombra-media); position: relative;">
+                <span class="tag-destaque" style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%);">Mais Assinado</span>
+                <h3 style="font-size: 1.5rem; color: var(--cor-primaria-escura);">Plano Reserva</h3>
+                <p style="margin: 1.5rem 0; color: var(--cor-texto-claro);">2 vinhos premium, de safras especiais, acompanhados pela nossa curadoria exclusiva impressa.</p>
+                <p style="font-size: 1.8rem; font-weight: 700; color: var(--cor-primaria); margin-bottom: 2rem;">R$ 189,00<span style="font-size: 1rem; color: var(--cor-texto-claro); font-weight: 400;">/mês</span></p>
+                <a href="#" class="botao-primario" style="display: block; width: 100%;">Assinar Plano Reserva</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-principal">
+        <div class="container-rodape">
+            <div class="coluna-rodape">
+                <h4>Vinheria Agnello</h4>
+                <p>A tradição do bom vinho, desde a nossa loja física até a sua taça.</p>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="vitrine">Nossos Vinhos</a></li>
+                    <li><a href="quiz.html">Descubra seu Vinho</a></li>
+                    <li><a href="#">Política de Entregas</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Atendimento</h4>
+                <p>Segunda a Sábado, das 9h às 18h</p>
+                <p>WhatsApp: (11) 99999-9999</p>
+                <p>Email: contato@vinheriaagnello.com.br</p>
+            </div>
+        </div>
+        <div class="direitos-rodape">
+            <p>&copy; 2026 Vinheria Agnello. Todos os direitos reservados. Projeto Acadêmico.</p>
+        </div>
+    </footer>
+
+    <script>
+        const btnMobile = document.getElementById('btn-mobile');
+        const menu = document.getElementById('menu');
+        const icones = document.getElementById('icones-user');
+
+        btnMobile.addEventListener('click', () => {
+            menu.classList.toggle('ativo');
+            icones.classList.toggle('ativo');
+        });
+    </script>
+</body>
+</html>

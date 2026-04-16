@@ -1,0 +1,117 @@
+
+.pagina-formulario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh; 
+    padding: 3rem 5%;
+}
+
+.container-form {
+    background-color: var(--cor-branco);
+    width: 100%;
+    max-width: 450px;
+    padding: 3rem;
+    border-radius: 8px;
+    box-shadow: var(--sombra-media);
+    border-top: 4px solid var(--cor-primaria); 
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.form-header h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.form-header p {
+    color: var(--cor-texto-claro);
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--cor-texto);
+    font-size: 0.9rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: var(--transicao);
+    background-color: #fafafa;
+    color: var(--cor-texto);
+    font-family: var(--fonte-texto);
+}
+
+.form-group input:focus {
+    border-color: var(--cor-primaria);
+    background-color: var(--cor-branco);
+    box-shadow: 0 0 0 3px rgba(107, 29, 47, 0.1); 
+    outline: none;
+}
+
+.link-esqueci-senha {
+    font-size: 0.8rem;
+    color: var(--cor-texto-claro);
+    text-align: right;
+    margin-top: 0.5rem;
+    transition: var(--transicao);
+}
+
+.link-esqueci-senha:hover {
+    color: var(--cor-primaria);
+    text-decoration: underline;
+}
+
+.form-login .botao-primario {
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-footer {
+    text-align: center;
+    border-top: 1px solid var(--cor-borda);
+    padding-top: 1.5rem;
+}
+
+.form-footer p {
+    font-size: 0.9rem;
+    color: var(--cor-texto-claro);
+    margin-bottom: 0.5rem;
+}
+
+.link-alternativo {
+    color: var(--cor-primaria);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: var(--transicao);
+}
+
+.link-alternativo:hover {
+    color: var(--cor-secundaria);
+}
+
+@media (max-width: 768px) {
+    .container-form {
+        padding: 2rem 1.5rem; 
+    }
+    
+    .form-header h2 {
+        font-size: 1.5rem;
+    }
+}

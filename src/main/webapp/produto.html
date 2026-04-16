@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabernet Sauvignon Reserva - Vinheria Agnello</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/globais.css">
+    <link rel="stylesheet" href="css/header-footer.css">
+    <link rel="stylesheet" href="css/paginas.css">
+    
+    <style>
+        @media (max-width: 768px) {
+            .detalhes-produto {
+                grid-template-columns: 1fr !important; 
+                gap: 2rem !important;
+            }
+            .info-produto {
+                text-align: center;
+            }
+            .form-compra {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+            .controle-quantidade {
+                display: flex;
+                justify-content: center;
+            }
+            .icones-harmonizacao {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .galeria-produto img {
+                max-height: 400px; 
+                margin: 0 auto;
+            }
+            .info-frete {
+                justify-content: center;
+                display: flex;
+                margin-top: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="cabecalho-principal">
+        <div class="container-cabecalho">
+            <a href="index.jsp" class="logo">
+                <h1>Vinheria Agnello</h1>
+            </a>
+            
+            <button class="btn-menu-mobile" id="btn-mobile" aria-label="Abrir Menu">
+                ☰
+            </button>
+
+            <nav class="menu-navegacao" id="menu">
+                <ul>
+                    <li><a href="index.jsp">Início</a></li>
+                    <li><a href="vitrine" class="ativo">Catálogo</a></li>
+                    <li><a href="quiz.html">Sommelier Virtual</a></li>
+                    <li><a href="clube.html">Clube Agnello</a></li>
+                </ul>
+            </nav>
+            <div class="icones-usuario" id="icones-user">
+                <a href="#" class="icone-login">Entrar</a>
+                <a href="carrinho.html" class="icone-carrinho">Carrinho (0)</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pagina-produto">
+        <div class="breadcrumb" style="margin-bottom: 1rem; font-size: 0.9rem; color: var(--cor-texto-claro);">
+            <a href="index.jsp">Início</a> &gt; 
+            <a href="vitrine">Catálogo</a> &gt; 
+            <span>Cabernet Sauvignon Reserva</span>
+        </div>
+
+        <section class="detalhes-produto">
+            <div class="galeria-produto">
+                <div class="imagem-principal" style="text-align: center; position: relative;">
+                    <span class="tag-destaque" style="position: absolute; top: 10px; left: 10px;">Aprovação Sr. Giulio</span>
+                    <img src="assets/img/vinho-tinto.png" alt="Garrafa de Vinho Tinto Cabernet Sauvignon Reserva">
+                </div>
+            </div>
+
+            <div class="info-produto">
+                <div class="cabecalho-info">
+                    <span class="categoria-vinho" style="color: var(--cor-secundaria-escura); font-weight: 600; font-size: 0.9rem;">Vinho Tinto • Mendoza, Argentina</span>
+                    <h2 style="margin-top: 0.5rem;">Cabernet Sauvignon Reserva</h2>
+                    <p class="safra-uva" style="color: var(--cor-texto-claro);">Safra: 2021 | Uva: 100% Cabernet Sauvignon</p>
+                </div>
+
+                <div class="preco-compra" style="margin: 2rem 0; padding-bottom: 2rem; border-bottom: 1px solid var(--cor-borda);">
+                    <p class="preco-atual" style="font-size: 2rem; font-weight: 700; color: var(--cor-primaria);">R$ 149,90</p>
+                    <p class="parcelamento" style="color: var(--cor-texto-claro); margin-bottom: 1.5rem;">ou 3x de R$ 49,96 sem juros</p>
+
+                    <form action="carrinho.html" class="form-compra">
+                        <div class="controle-quantidade" style="display: flex; align-items: center; gap: 10px; margin-bottom: 1rem;">
+                            <button type="button" class="btn-qtd" style="background: var(--cor-borda); width: 40px; height: 40px; font-size: 1.2rem; border-radius: 4px;">-</button>
+                            <input type="number" value="1" min="1" max="24" class="input-qtd" style="width: 50px; height: 40px; text-align: center; font-weight: bold; border: 1px solid var(--cor-borda); border-radius: 4px;">
+                            <button type="button" class="btn-qtd" style="background: var(--cor-borda); width: 40px; height: 40px; font-size: 1.2rem; border-radius: 4px;">+</button>
+                        </div>
+                        <button type="submit" class="botao-primario botao-adicionar" style="width: 100%; max-width: 300px;">Adicionar ao Carrinho</button>
+                    </form>
+                    
+                    <div class="info-frete" style="display: flex; align-items: center; gap: 10px; margin-top: 1.5rem; background: #fdf0f2; padding: 1rem; border-radius: 8px;">
+                        <img src="assets/icones/caixa.png" alt="Ícone de Caixa" class="icone-pequeno" style="width: 24px;">
+                        <p style="font-size: 0.9rem; color: var(--cor-primaria-escura);">Envio em <strong>Embalagem Antichoque e Climatizada</strong></p>
+                    </div>
+                </div>
+
+                <div class="caracteristicas-sensoriais">
+                    <h3>Perfil do Vinho</h3>
+                    
+                    <div class="barra-sensorial" style="display: flex; align-items: center; gap: 1rem; margin: 0.8rem 0;">
+                        <span class="label-sensorial" style="width: 60px; font-weight: 600; font-size: 0.9rem;">Doçura</span>
+                        <div class="trilho-barra" style="flex: 1;">
+                            <div class="preenchimento-barra" style="width: 20%;"></div>
+                        </div>
+                        <span class="desc-sensorial" style="width: 80px; text-align: right; font-size: 0.9rem; color: var(--cor-texto-claro);">Seco</span>
+                    </div>
+
+                    <div class="barra-sensorial" style="display: flex; align-items: center; gap: 1rem; margin: 0.8rem 0;">
+                        <span class="label-sensorial" style="width: 60px; font-weight: 600; font-size: 0.9rem;">Corpo</span>
+                        <div class="trilho-barra" style="flex: 1;">
+                            <div class="preenchimento-barra" style="width: 85%;"></div>
+                        </div>
+                        <span class="desc-sensorial" style="width: 80px; text-align: right; font-size: 0.9rem; color: var(--cor-texto-claro);">Encorpado</span>
+                    </div>
+
+                    <div class="barra-sensorial" style="display: flex; align-items: center; gap: 1rem; margin: 0.8rem 0;">
+                        <span class="label-sensorial" style="width: 60px; font-weight: 600; font-size: 0.9rem;">Acidez</span>
+                        <div class="trilho-barra" style="flex: 1;">
+                            <div class="preenchimento-barra" style="width: 60%;"></div>
+                        </div>
+                        <span class="desc-sensorial" style="width: 80px; text-align: right; font-size: 0.9rem; color: var(--cor-texto-claro);">Média</span>
+                    </div>
+                </div>
+
+                <div class="harmonizacao-ideal" style="margin-top: 2rem;">
+                    <h3>Harmonização Ideal</h3>
+                    <div class="icones-harmonizacao">
+                        <div class="item-harmonizacao" style="text-align: center;">
+                            <img src="assets/icones/carne.png" alt="Carnes Vermelhas" style="width: 40px; margin: 0 auto 0.5rem;">
+                            <span style="font-size: 0.85rem;">Carnes Vermelhas</span>
+                        </div>
+                        <div class="item-harmonizacao" style="text-align: center;">
+                            <img src="assets/icones/massa.png" alt="Massas com molho forte" style="width: 40px; margin: 0 auto 0.5rem;">
+                            <span style="font-size: 0.85rem;">Massas</span>
+                        </div>
+                        <div class="item-harmonizacao" style="text-align: center;">
+                            <img src="assets/icones/queijo.png" alt="Queijos curados" style="width: 40px; margin: 0 auto 0.5rem;">
+                            <span style="font-size: 0.85rem;">Queijos Duros</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="descricao-expandida" style="margin-top: 4rem; background: var(--cor-branco); padding: 2rem; border-radius: 8px; box-shadow: var(--sombra-suave);">
+            <div class="container-descricao">
+                <div class="texto-descricao">
+                    <h3>A Palavra do Sommelier</h3>
+                    <p style="font-style: italic; color: var(--cor-primaria-escura); border-left: 4px solid var(--cor-secundaria); padding-left: 1rem; margin-bottom: 2rem;">
+                        "Este é, sem dúvida, um dos meus rótulos favoritos para um jantar especial. Produzido no coração de Mendoza, ele passa 12 meses em barricas de carvalho francês, o que lhe confere notas elegantes de baunilha e chocolate amargo, sem perder a força das frutas negras." <br><br><strong>- Sr. Giulio</strong>
+                    </p>
+                    
+                    <h4>Ficha Técnica</h4>
+                    <ul class="lista-ficha-tecnica" style="line-height: 2;">
+                        <li><strong>Teor Alcoólico:</strong> 14%</li>
+                        <li><strong>Temperatura de Serviço:</strong> 16°C a 18°C</li>
+                        <li><strong>Potencial de Guarda:</strong> 5 a 8 anos</li>
+                        <li><strong>Visual:</strong> Vermelho rubi intenso e profundo.</li>
+                        <li><strong>Olfativo:</strong> Frutas vermelhas maduras, pimentão, notas de tabaco e café.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-principal">
+        <div class="container-rodape">
+            <div class="coluna-rodape">
+                <h4>Vinheria Agnello</h4>
+                <p>A tradição do bom vinho, desde a nossa loja física até a sua taça.</p>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="vitrine">Nossos Vinhos</a></li>
+                    <li><a href="quiz.html">Descubra seu Vinho</a></li>
+                    <li><a href="#">Política de Entregas</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+            <div class="coluna-rodape">
+                <h4>Atendimento</h4>
+                <p>Segunda a Sábado, das 9h às 18h</p>
+                <p>WhatsApp: (11) 99999-9999</p>
+                <p>Email: contato@vinheriaagnello.com.br</p>
+            </div>
+        </div>
+        <div class="direitos-rodape">
+            <p>&copy; 2026 Vinheria Agnello. Todos os direitos reservados. Projeto Acadêmico.</p>
+        </div>
+    </footer>
+
+    <script>
+        const btnMobile = document.getElementById('btn-mobile');
+        const menu = document.getElementById('menu');
+        const icones = document.getElementById('icones-user');
+
+        btnMobile.addEventListener('click', () => {
+            menu.classList.toggle('ativo');
+            icones.classList.toggle('ativo');
+        });
+    </script>
+</body>
+</html>

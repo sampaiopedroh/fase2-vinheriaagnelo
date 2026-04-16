@@ -1,0 +1,114 @@
+:root {
+    --cor-primaria: #6b1d2f;          
+    --cor-primaria-escura: #4a1320;   
+    --cor-secundaria: #c9a25b;       
+    --cor-secundaria-escura: #a88544;
+    
+    --cor-texto: #2c2c2c;            
+    --cor-texto-claro: #666666;     
+    --cor-fundo: #fdfaf6;            
+    --cor-branco: #ffffff;           
+    --cor-borda: #e5e5e5;             
+    
+    --fonte-titulos: 'Lora', serif;
+    --fonte-texto: 'Montserrat', sans-serif;
+    
+    --sombra-suave: 0 4px 12px rgba(0, 0, 0, 0.05);
+    --sombra-media: 0 8px 24px rgba(0, 0, 0, 0.1);
+    
+    --transicao: all 0.3s ease;
+}
+
+body {
+    font-family: var(--fonte-texto);
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--fonte-titulos);
+    color: var(--cor-primaria-escura);
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+a {
+    transition: var(--transicao);
+    text-decoration: none;
+}
+
+.botao-primario {
+    display: inline-block;
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    font-weight: 600;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    text-align: center;
+    border: 2px solid var(--cor-primaria);
+    transition: var(--transicao);
+    cursor: pointer;
+}
+
+.botao-primario:hover {
+    background-color: var(--cor-primaria-escura);
+    border-color: var(--cor-primaria-escura);
+    color: var(--cor-branco);
+}
+
+.botao-secundario {
+    display: inline-block;
+    background-color: transparent;
+    color: var(--cor-primaria);
+    font-weight: 600;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    text-align: center;
+    border: 2px solid var(--cor-primaria);
+    transition: var(--transicao);
+    cursor: pointer;
+}
+
+.botao-secundario:hover {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+}
+
+.botao-primario.grande, 
+.botao-secundario.grande {
+    padding: 1.2rem 2.5rem;
+    font-size: 1.1rem;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    display: block;
+}
+
+.botao-secundario.pequeno {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+}
+
+.tag-destaque {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-branco);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 0.3rem 0.6rem;
+    border-radius: 2px;
+    display: inline-block;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+}
